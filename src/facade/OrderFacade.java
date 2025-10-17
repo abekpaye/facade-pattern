@@ -1,4 +1,7 @@
-class OrderFacade {
+package facade;
+import services.*;
+
+public class OrderFacade {
     private final InventoryService inventory;
     private final PaymentService payment;
     private final ShippingService shipping;
